@@ -101,20 +101,6 @@ const metaByName: Record<string, ProjectMeta> = {
       { value: "59.4%", label: "Of the extra visits captured by showing the ad to the 10% most likely to respond" },
     ],
   },
-  "Rossmann Sales Forecasting": {
-    slug: "rossmann-forecasting",
-    shortName: "Rossmann Forecasting",
-    category: "Machine Learning",
-    metric: "Forecast error of 9.2%, against 18.9% for the best simple rule",
-    flow: ["SALES", "FEATURES", "LIGHTGBM", "42 DAYS"],
-    active: 2,
-    stats: [
-      { value: "1,115", label: "Stores forecast, six weeks ahead" },
-      { value: "9.2%", label: "Forecast error" },
-      { value: "51%", label: "Less error than the best simple rule" },
-      { value: "86.4%", label: "Of actual sales landed inside the 90% range" },
-    ],
-  },
   "Job Postings Insights": {
     slug: "job-postings-insights",
     shortName: "Job Postings Insights",
