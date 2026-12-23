@@ -1,14 +1,15 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { Sun, Moon } from "lucide-react";
+
+const noSubscribe = () => () => {};
 
 export function ThemeToggle({ boxed = false }: { boxed?: boolean }) {
   const { resolvedTheme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => setMounted(true), []);
+  // False on the server and during hydration, true afterwards
+  const mounted = useSyncExternalStore(noSubscribe, () => true, () => false);
 
   if (!mounted) {
     return <div className={boxed ? "w-11 h-11" : "w-9 h-9"} />;
