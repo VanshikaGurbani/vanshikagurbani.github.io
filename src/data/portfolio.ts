@@ -71,6 +71,10 @@ export const skills: Skill[] = [
   { name: "Natural Language Processing", category: "AI & LLM Systems" },
   { name: "LLM Evaluation", category: "AI & LLM Systems" },
   { name: "SentenceTransformers", category: "AI & LLM Systems" },
+  { name: "Large Language Models", category: "AI & LLM Systems" },
+  { name: "FAISS", category: "AI & LLM Systems" },
+  { name: "FastEmbed", category: "AI & LLM Systems" },
+  { name: "LLM APIs (Claude, Gemini, Groq)", category: "AI & LLM Systems" },
 
   // Backend & Frontend
   { name: "FastAPI", category: "Backend & Frontend" },
@@ -97,6 +101,17 @@ export const skills: Skill[] = [
   { name: "TensorFlow", category: "ML & Data" },
   { name: "Pandas", category: "ML & Data" },
   { name: "ETL & Data Pipelines", category: "ML & Data" },
+  { name: "Machine Learning", category: "ML & Data" },
+  { name: "Deep Learning", category: "ML & Data" },
+  { name: "LightGBM", category: "ML & Data" },
+  { name: "XGBoost", category: "ML & Data" },
+  { name: "Causal Inference", category: "ML & Data" },
+  { name: "Experiment Design", category: "ML & Data" },
+  { name: "Hypothesis Testing", category: "ML & Data" },
+  { name: "Uplift Modeling", category: "ML & Data" },
+  { name: "Cohort and RFM Analysis", category: "ML & Data" },
+  { name: "DuckDB", category: "ML & Data" },
+  { name: "SQLAlchemy", category: "ML & Data" },
 
   // Visualization
   { name: "Plotly", category: "Visualization" },
@@ -132,12 +147,13 @@ export const experiences: Experience[] = [
     description:
       "Built **physics-informed machine learning systems** and AI tools for pharmaceutical manufacturing research across simulation, optimization, NLP, and full-stack deployment.",
     bullets: [
-      "Ported a **legacy MATLAB granulation codebase** into **Python ML pipelines**, cutting simulation runtime by **35%** and validation time by **60%**, with automated benchmarking that verifies numerical parity against the original models.",
-      "Trained **Gradient Boosting and Random Forest surrogate models** on **150 simulation cases**, iteratively expanded through targeted data generation, achieving **98% accuracy** against held-out data and replacing multi-hour physics simulations with **sub-second predictions** of manufacturing outcomes.",
-      "Diagnosed a **systematic model error** through controlled variable-isolation testing, cutting worst-case prediction error from **47% to 8.6%** by fine-tuning against validated reference cases.",
-      "Owned **CI/CD**, environment setup, and deployment for shared research tools across **GitHub Codespaces**, **JupyterHub**, and **SLURM**-based university HPC systems, used daily by NSF program managers and lab researchers.",
-      "Automated reviewer assignment with conflict-of-interest checks for NSF grant panels using **PuLP optimization** and **SentenceTransformer + TF-IDF** semantic matching, replacing a **days-long manual process** with an 8-app Streamlit platform.",
-      "Built an AI tool grouping and summarizing NSF proposals by topic using **KeyBERT + fuzzy c-means clustering** and a **4-model HuggingFace summarization pipeline** (BART, Pegasus, T5), removing manual review across **30+ proposals per cycle**.",
+      "Developed **ML prediction models** using **150 simulation cases**, achieving **R² of 0.98** on held-out data and replacing multi-hour physics simulations with **sub-second predictions**.",
+      "Reduced prediction error from **47% to 3.6%** on key test cases through **controlled variable-isolation experiments**.",
+      "Ported a **legacy MATLAB granulation codebase** into **Python ML pipelines**, cutting simulation runtime by **35%** and validation time by **60%**.",
+      "Engineered an **NLP-powered recommendation system** using **SentenceTransformers**, **KeyBERT** and the **OpenAlex API** to rank reviewer-proposal relevance and cluster **30+ NSF grant proposals** by topic per cycle.",
+      "Built a **constraint-based optimization engine** for reviewer assignments, covering conflicts of interest, workload balancing, reviewer preferences and role-specific limits.",
+      "Developed end-to-end **Streamlit apps** integrating data pipelines, model inference and interactive visualizations.",
+      "Owned **CI/CD**, environment setup and deployment for shared research tools.",
     ],
   },
   {
@@ -301,15 +317,6 @@ export const projects: Project[] = [
     tech: ["Python", "DuckDB", "pandas", "scikit-learn", "LightGBM", "EconML", "Streamlit", "pytest", "GitHub Actions"],
     github: "https://github.com/VanshikaGurbani/experimentation-toolkit",
     live: "https://experimentation-toolkit.streamlit.app/",
-  },
-  {
-    name: "Rossmann Sales Forecasting",
-    tagline:
-      "A six-week sales forecast for every store in a 1,115-store drugstore chain, so managers can plan staff and stock, tested the way a planner would really use it, with a stated margin of error.",
-    description:
-      "A forecasting project on the public Kaggle Rossmann drugstore data. For every open store it predicts daily sales 42 days (six weeks) ahead. One shared LightGBM model covers all 1,115 stores, and it is scored on three later time windows it never saw, with no sales from the forecast period leaking in.",
-    tech: ["Python", "LightGBM", "Random Forest", "Prophet", "SHAP", "Conformal Prediction"],
-    github: "https://github.com/VanshikaGurbani/rossmann_forecasting",
   },
   {
     name: "Job Postings Insights",

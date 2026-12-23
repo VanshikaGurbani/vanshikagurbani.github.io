@@ -22,5 +22,5 @@ This portfolio covers my projects, experience, and background across AI/ML, NLP,
 
 ## Connect
 
-- LinkedIn: [linkedin.com/in/vanshikagurbani](https://linkedin.com/in/vanshikagurbani)
-- Email: vanshika.gurban25@gmail.com
+- LinkedIn: [linkedin.com/in/vanshika-gurbani](https://www.linkedin.com/in/vanshika-gurbani/)
+- Email: vanshika.gurbani25@gmail.com
